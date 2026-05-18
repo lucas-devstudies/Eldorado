@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* importações das demais páginas*/
+@import './nav.css';
+@import './card.css';
+@import './button.css';
+
+
+@theme{
+  --color-primary: #ff9d1c;
+  --color-gray: #F8F8F8;
+  --color-black: #262626;
+}

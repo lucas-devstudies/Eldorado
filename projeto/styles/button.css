@@ -1,0 +1,7 @@
+.button{
+    user-select: none;
+}
+
+.button:hover{
+    background-color: #ff771c;
+}

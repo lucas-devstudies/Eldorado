@@ -1,0 +1,11 @@
+.card{
+    height: auto;
+    max-width: 20rem;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 0 0.5rem 0 rgba(255,157,28,0.5);
+
+}
+.card:hover{
+    box-shadow: 0 0 2rem 0 rgba(255,157,28,0.5);
+}
