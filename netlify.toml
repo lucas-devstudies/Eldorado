@@ -1,4 +1,4 @@
 [build]
-  base = "Eldorado"
-  publish = "projeto/.next"
+  base = "projeto"
+  publish = ".next"
   command = "npm run build"
