@@ -6,6 +6,7 @@ import { Project } from "@/models/project";
 import { Experience } from "@/models/experience";
 import Link from "next/link";
 import { experienceService } from "@/services/experienceService";
+import Footer from "@/components/footer";
 
 
 export default function Home() {
@@ -24,7 +25,7 @@ export default function Home() {
           <CustomButton name="Saber mais"/>
         </Link>
       </section>
-      <section className="flex gap-2 w-full bg-gray items-center justify-center py-2 h-auto flex-col pbe-5 ">
+      <section className="flex gap-2 w-full bg-gray items-center justify-center py-2 h-auto flex-col pbe-5 px-3">
         <h2 className="font-bold py-3 text-xl">Projetos Recentes</h2>
         <div className="flex justify-center items-center w-full max-w-5xl flex-col gap-2 sm:flex-row sm:justify-between mx-40">
           {
@@ -56,16 +57,7 @@ export default function Home() {
           })
           }
       </section>
-      <section className="footer flex bg-black h-auto px-3 w-full py-4 flex-col sm:flex-row justify-center sm:justify-between gap-2 items-center px-5">
-        <div className="flex flex-col text-white items-start">
-          <p className="opacity-60">Interessado em fazer contao?</p>
-          <p>lucasfdasilva2002@gmail.com</p>
-        </div>
-        <div className="flex flex-col text-white items-end">
-          <p className="opacity-60">@2026 todos os direitos reservados</p>
-          <p>Feito por @lucas-devstudies</p>
-        </div>
-      </section>
+      <Footer></Footer>
     </main>
   );
 }

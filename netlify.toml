@@ -1,0 +1,4 @@
+[build]
+  base = "projeto"
+  publish = "projeto/.next"
+  command = "npm run build"
